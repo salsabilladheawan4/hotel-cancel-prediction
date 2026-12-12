@@ -1,0 +1,5 @@
+hotel_bookings.csv
+__pycache__/
+*.pyc
+.venv/
+venv/

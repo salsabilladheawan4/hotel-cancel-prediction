@@ -1,0 +1,315 @@
+{
+ "dibuat": "2026-12-06 14:01",
+ "versi": {
+  "scikit-learn": "1.9.1",
+  "pandas": "3.0.6",
+  "numpy": "2.5.4"
+ },
+ "params_rf": {
+  "n_estimators": 200,
+  "max_depth": 20,
+  "min_samples_leaf": 3,
+  "max_features": "sqrt",
+  "class_weight": "balanced"
+ },
+ "jumlah_data": 85142,
+ "jumlah_latih": 68113,
+ "jumlah_uji": 17029,
+ "proporsi_batal_pct": 27.68786262948956,
+ "metrik_uji": {
+  "Accuracy": 0.7884784778906571,
+  "Precision": 0.5849748053137883,
+  "Recall": 0.8125132555673383,
+  "F1-score": 0.6802201704545454,
+  "ROC-AUC": 0.884253247172648
+ },
+ "metrik_latih": {
+  "Accuracy": 0.8480466283969287,
+  "Precision": 0.6618973324707942,
+  "Recall": 0.9223182565353412,
+  "F1-score": 0.7707031769240994,
+  "ROC-AUC": 0.9427377722773685
+ },
+ "metrik_pembanding": {
+  "Dummy (kelas mayoritas)": {
+   "Accuracy": 0.7231193845792472,
+   "Precision": 0.0,
+   "Recall": 0.0,
+   "F1-score": 0.0,
+   "ROC-AUC": 0.5
+  },
+  "Logistic Regression": {
+   "Accuracy": 0.7838393329026954,
+   "Precision": 0.668075422626788,
+   "Recall": 0.43584305408271473,
+   "F1-score": 0.5275317674239507,
+   "ROC-AUC": 0.8250418658051747
+  }
+ },
+ "metrik_split_waktu": {
+  "Accuracy": 0.7552344251766218,
+  "Precision": 0.62656048213517,
+  "Recall": 0.5837176659314217,
+  "F1-score": 0.6043807744212603,
+  "ROC-AUC": 0.8037890625614312
+ },
+ "ambang": {
+  "rendah": 0.35,
+  "tinggi": 0.65
+ },
+ "kalibrasi": [
+  {
+   "label": "Rendah",
+   "batas_bawah": 0,
+   "batas_atas": 0.35,
+   "jumlah": 7711,
+   "persen_batal": 3.747892620931138
+  },
+  {
+   "label": "Sedang",
+   "batas_bawah": 0.35,
+   "batas_atas": 0.65,
+   "jumlah": 5252,
+   "persen_batal": 28.94135567402894
+  },
+  {
+   "label": "Tinggi",
+   "batas_bawah": 0.65,
+   "batas_atas": 1.0,
+   "jumlah": 4066,
+   "persen_batal": 71.47073290703393
+  }
+ ],
+ "kalibrasi_detail": [
+  {
+   "dari": 0.0,
+   "sampai": 0.1,
+   "jumlah": 4105,
+   "persen_batal": 0.341047503045067
+  },
+  {
+   "dari": 0.1,
+   "sampai": 0.2,
+   "jumlah": 1605,
+   "persen_batal": 4.7352024922118385
+  },
+  {
+   "dari": 0.2,
+   "sampai": 0.3,
+   "jumlah": 1350,
+   "persen_batal": 8.962962962962964
+  },
+  {
+   "dari": 0.3,
+   "sampai": 0.4,
+   "jumlah": 1388,
+   "persen_batal": 13.976945244956774
+  },
+  {
+   "dari": 0.4,
+   "sampai": 0.5,
+   "jumlah": 2032,
+   "persen_batal": 23.572834645669293
+  },
+  {
+   "dari": 0.5,
+   "sampai": 0.6,
+   "jumlah": 1840,
+   "persen_batal": 34.29347826086956
+  },
+  {
+   "dari": 0.6,
+   "sampai": 0.7,
+   "jumlah": 1206,
+   "persen_batal": 49.585406301824214
+  },
+  {
+   "dari": 0.7,
+   "sampai": 0.8,
+   "jumlah": 1521,
+   "persen_batal": 63.642340565417484
+  },
+  {
+   "dari": 0.8,
+   "sampai": 0.9,
+   "jumlah": 1575,
+   "persen_batal": 78.7936507936508
+  },
+  {
+   "dari": 0.9,
+   "sampai": 1.0,
+   "jumlah": 407,
+   "persen_batal": 96.56019656019656
+  }
+ ],
+ "batas": {
+  "adr_maks": 229.035,
+  "lead_time_maks": 737
+ },
+ "top_negara": [
+  "PRT",
+  "GBR",
+  "FRA",
+  "ESP",
+  "DEU",
+  "ITA",
+  "IRL",
+  "BEL",
+  "BRA",
+  "NLD"
+ ],
+ "peta_negara": {
+  "PRT": "Portugal",
+  "GBR": "Britania Raya",
+  "FRA": "Prancis",
+  "ESP": "Spanyol",
+  "DEU": "Jerman",
+  "ITA": "Italia",
+  "IRL": "Irlandia",
+  "BEL": "Belgia",
+  "BRA": "Brasil",
+  "NLD": "Belanda"
+ },
+ "pilihan": {
+  "hotel": [
+   "City Hotel",
+   "Resort Hotel"
+  ],
+  "meal": [
+   "BB",
+   "FB",
+   "HB",
+   "SC"
+  ],
+  "market_segment": [
+   "Aviation",
+   "Complementary",
+   "Corporate",
+   "Direct",
+   "Groups",
+   "Offline TA/TO",
+   "Online TA",
+   "Undefined"
+  ],
+  "distribution_channel": [
+   "Corporate",
+   "Direct",
+   "GDS",
+   "TA/TO",
+   "Undefined"
+  ],
+  "reserved_room_type": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F",
+   "G",
+   "H",
+   "L"
+  ],
+  "deposit_type": [
+   "No Deposit",
+   "Non Refund",
+   "Refundable"
+  ],
+  "customer_type": [
+   "Contract",
+   "Group",
+   "Transient",
+   "Transient-Party"
+  ]
+ },
+ "fitur_penting": [
+  {
+   "fitur": "lead_time",
+   "nilai": 0.14890317821270818
+  },
+  {
+   "fitur": "country_group_PRT",
+   "nilai": 0.09916834313179371
+  },
+  {
+   "fitur": "required_car_parking_spaces",
+   "nilai": 0.08519091505239894
+  },
+  {
+   "fitur": "total_of_special_requests",
+   "nilai": 0.07427419542571376
+  },
+  {
+   "fitur": "market_segment_Online TA",
+   "nilai": 0.06041468825814735
+  },
+  {
+   "fitur": "adr",
+   "nilai": 0.06019277722900573
+  },
+  {
+   "fitur": "market_segment_Offline TA/TO",
+   "nilai": 0.03606377874996046
+  },
+  {
+   "fitur": "arrival_date_week_number",
+   "nilai": 0.03280330837439747
+  },
+  {
+   "fitur": "arrival_date_day_of_month",
+   "nilai": 0.027294311975727247
+  },
+  {
+   "fitur": "total_nights",
+   "nilai": 0.025802583640654627
+  },
+  {
+   "fitur": "customer_type_Transient",
+   "nilai": 0.02451321299841099
+  },
+  {
+   "fitur": "arrival_month_num",
+   "nilai": 0.021203948412428262
+  },
+  {
+   "fitur": "previous_cancellations",
+   "nilai": 0.01953189942354527
+  },
+  {
+   "fitur": "stays_in_week_nights",
+   "nilai": 0.018694245565390764
+  },
+  {
+   "fitur": "distribution_channel_TA/TO",
+   "nilai": 0.017778675822633996
+  }
+ ],
+ "contoh_baris": {
+  "hotel": "Resort Hotel",
+  "lead_time": 144,
+  "arrival_date_year": 2017,
+  "arrival_date_month": "July",
+  "arrival_date_week_number": 29,
+  "arrival_date_day_of_month": 16,
+  "stays_in_weekend_nights": 2,
+  "stays_in_week_nights": 2,
+  "adults": 2,
+  "children": 0,
+  "babies": 0,
+  "meal": "BB",
+  "country": "CN",
+  "market_segment": "Offline TA/TO",
+  "distribution_channel": "TA/TO",
+  "is_repeated_guest": 0,
+  "previous_cancellations": 0,
+  "previous_bookings_not_canceled": 0,
+  "reserved_room_type": "A",
+  "deposit_type": "No Deposit",
+  "days_in_waiting_list": 0,
+  "customer_type": "Transient",
+  "adr": 118.5,
+  "required_car_parking_spaces": 0,
+  "total_of_special_requests": 0,
+  "has_agent": 1,
+  "has_company": 0
+ }
+}
